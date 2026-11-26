@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio 03 - Lançamento de Evento</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">DS • Bootstrap 5</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPortifolio" aria-controls="menuPortifolio" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPortifolio">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Início</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio01.html">Desafio 01</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio02.html">Desafio 02</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="desafio03.html">Desafio 03</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio04.html">Desafio 04</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio05.html">Desafio 05</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-info text-dark py-5">
+    <div class="container py-2">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-7">
+          <span class="badge bg-dark text-info mb-2">Evento Oficial 2026 • Campo Largo</span>
+          <h1 class="display-4 fw-bold">ExpoTech & Arena E-Sports</h1>
+          <p class="lead mb-4">
+            Dois dias de campeonato competitivo, maratona de programação e demonstrações de tecnologia abertas para estudantes e equipes da região.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#inscricao" class="btn btn-dark btn-lg px-4">Inscrever Equipe</a>
+            <a href="#diferenciais" class="btn btn-outline-dark btn-lg px-4">Conhecer o Evento</a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-5">
+          <img
+            src="https://assets.portalleodias.com/2024/04/1200x900-2025-04-15T185928.366-615x461.jpg"
+            alt="Palco e computadores iluminados de campeonato de e-sports"
+            class="img-fluid rounded-3 shadow"
+          >
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5 flex-grow-1">
+    <section id="diferenciais" class="mb-5">
+      <div class="mb-4">
+        <span class="badge bg-info text-dark mb-2">Por que participar</span>
+        <h2 class="h3 fw-bold mb-1">3 Diferenciais do Evento</h2>
+        <p class="text-muted mb-0">Estrutura preparada para competidores, expositores e visitantes.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-info text-dark align-self-start mb-2">Diferencial 01</span>
+              <h5 class="card-title fw-bold">Arena Competitiva Padronizada</h5>
+              <p class="card-text text-muted flex-grow-1">
+                Estações idênticas com rede dedicada de baixa latência e suporte técnico presencial durante todas as partidas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-info text-dark align-self-start mb-2">Diferencial 02</span>
+              <h5 class="card-title fw-bold">Transmissão e Placar ao Vivo</h5>
+              <p class="card-text text-muted flex-grow-1">
+                Acompanhamento em tempo real das chaves eliminatórias no auditório principal e via transmissão online.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-info text-dark align-self-start mb-2">Diferencial 03</span>
+              <h5 class="card-title fw-bold">Feira de Inovação e Workshops</h5>
+              <p class="card-text text-muted flex-grow-1">
+                Exposição de projetos estudantis, oficinas práticas de front-end e premiação com certificados para os participantes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscricao" class="card shadow-sm">
+      <div class="card-body p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+          <h5 class="card-title fw-bold mb-1">Garanta sua vaga na ExpoTech & Arena E-Sports</h5>
+          <p class="card-text text-muted mb-0">Inscrições gratuitas para visitantes e vagas limitadas para equipes competidoras.</p>
+        </div>
+        <button type="button" class="btn btn-outline-info text-dark fw-bold px-4" onclick="alert('Pré-inscrição confirmada! Aguarde o regulamento no seu e-mail.')">
+          Confirmar Inscrição
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white-50 text-center py-3 mt-auto">
+    <div class="container">
+      <small>Curso Técnico em Desenvolvimento de Sistemas • SESI/SENAI Campo Largo</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
